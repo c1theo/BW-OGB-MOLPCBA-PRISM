@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-OGB-MOLPCBA-PRISM or its verification suite, please cite this work."
+title: "BW-OGB-MOLPCBA-PRISM: Multi-Paradigm Molecular Graph and Multi-Scale Pharmacophore Fusion with Valid-Calibrated Split-Conformal Virtual Screening on Stanford OGB ogbg-molpcba"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-29"
+url: "https://github.com/c1theo/BW-OGB-MOLPCBA-PRISM"
+license: "Apache-2.0"

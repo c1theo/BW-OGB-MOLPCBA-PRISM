@@ -1,0 +1,54 @@
+{
+  "ogbg_molpcba/mapping/mol.csv.gz": {
+    "bytes": 14823097,
+    "sha256": "9331d63dc3e6c1793ac96163f45a2edb9c9f02cf040ef05cd4fea5bc1d8dd1a7"
+  },
+  "ogbg_molpcba/mapping/README.md": {
+    "bytes": 322,
+    "sha256": "e6b64bdc76f68f18bb3c4c9c9826eefa64be48748848670f6c5a11835d618c3f"
+  },
+  "ogbg_molpcba/processed/data_processed": {
+    "bytes": 2304405655,
+    "sha256": "697d674b68715990abe046d15f8d99a35fa4039e05c7e3b34d4dac695e818503"
+  },
+  "ogbg_molpcba/raw/edge-feat.csv.gz": {
+    "bytes": 3426845,
+    "sha256": "01996c951682da2f14b4a0e96e9bf2139cee563501a1afe42d6775d1ac631fbb"
+  },
+  "ogbg_molpcba/raw/edge.csv.gz": {
+    "bytes": 6533295,
+    "sha256": "ddfd2784335051c80fadeae2a719722a739fcf8469fe4210fe3a6d2aecf19a49"
+  },
+  "ogbg_molpcba/raw/graph-label.csv.gz": {
+    "bytes": 5522896,
+    "sha256": "ae9430cf3c2c7697c0318ef1a9f32d6536e4ade48e7e09a81da9ade9fb7bb7a2"
+  },
+  "ogbg_molpcba/raw/node-feat.csv.gz": {
+    "bytes": 7537905,
+    "sha256": "a12f622d874376cfae12e63fed0e93f58756fce8d9b2c4e2ec78ce8213fe91bc"
+  },
+  "ogbg_molpcba/raw/num-edge-list.csv.gz": {
+    "bytes": 356744,
+    "sha256": "f0bba7a5d46c5a0595ff0bb2c89a80e881282e8563037a29985295fefa2ab98e"
+  },
+  "ogbg_molpcba/raw/num-node-list.csv.gz": {
+    "bytes": 345652,
+    "sha256": "59c9db42c2dcbb1066b31e9c779f0265c6ca0f669c675c92f81d9115d70cbed0"
+  },
+  "ogbg_molpcba/RELEASE_v1.txt": {
+    "bytes": 71,
+    "sha256": "e6f109fcccdf572054b90b9d42e25f5b0a9ea08580c3d5b437780d2642510a57"
+  },
+  "ogbg_molpcba/split/scaffold/test.csv.gz": {
+    "bytes": 103773,
+    "sha256": "81b3022e11fccabb751e8261c9ee4ca0f35912bbb4534b89a4b5d4476f083fd8"
+  },
+  "ogbg_molpcba/split/scaffold/train.csv.gz": {
+    "bytes": 776428,
+    "sha256": "d0c117a0b524ccccf5f6fc9f8a08eac768a3d8074e9c89ccf3353860dda68613"
+  },
+  "ogbg_molpcba/split/scaffold/valid.csv.gz": {
+    "bytes": 104776,
+    "sha256": "f5585e37a88202c0d3348ed8f8db61d4ff6960adbde761bd17a5df07a92828c6"
+  }
+}
